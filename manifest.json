@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Quiz Assistant — Multi Provider",
+  "version": "0.17.0",
+  "description": "Подсказки по текстовым вопросам в боковой панели Chrome.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "sidePanel",
+    "scripting",
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://api.deepseek.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Quiz Assistant"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ]
+}

@@ -1,0 +1,4 @@
+[
+  {"question":"What is DNS?","answers":["Domain Name System"],"explanation":"DNS associates domain names with records such as IP addresses."},
+  {"question":"Which numbers are prime?","answers":["2","3"],"explanation":"Both have exactly two positive divisors."}
+]
