@@ -6,7 +6,7 @@ A Chrome/Chromium Manifest V3 extension for permitted practice quizzes. It reads
 
 ## Install (Windows, Linux, macOS)
 
-1. On GitHub, click **Code → Download ZIP** (or [download the main branch ZIP](https://github.com/HroftKopf/quiz-assistant/archive/refs/heads/main.zip)) and extract it to a permanent folder. The source includes the prebuilt bundle and can be installed directly.
+1. On GitHub, click **Code → Download ZIP** (or [download the main branch ZIP](https://github.com/nyrx01/quiz-assistant/archive/refs/heads/main.zip)) and extract it to a permanent folder. The source includes the prebuilt bundle and can be installed directly.
 2. Open `chrome://extensions/` in Chrome/Chromium 116 or later.
 3. Enable **Developer mode**, click **Load unpacked**, and select the extracted folder containing `manifest.json`.
 4. Open Quiz Assistant (Q), configure your own API provider, model and key, and save. Allow access to the selected API endpoint if prompted.
